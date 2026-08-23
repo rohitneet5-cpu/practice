@@ -1,0 +1,22 @@
+# Students marks analyzer
+
+def analyze_marks(marks):
+    total = sum(marks)
+    average = total / len(marks)
+    highest = max(highest)
+    lowest = min(lowest)
+
+    print(f"Total : {total}")
+    print(f"Average : {average:.2f}")
+    print(f"Highest : {highest}")
+    print(f"lowest  : {lowest}")
+
+    if average >= 90:
+        grade = "A+"
+    elif average >= 75:
+        grade = "A"
+    elif average >= 60:
+        grade = "B"
+    else:
+        grade = "C"
+        
